@@ -1,0 +1,22 @@
+
+name: smart_gesture_assist
+description: A gesture-based assistive Flutter app.
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  camera: ^0.11.0+2
+  tflite_flutter: ^0.11.0
+  flutter_tts: ^3.6.3
+  provider: ^6.0.5
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/hand_gesture.tflite
